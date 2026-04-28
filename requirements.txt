@@ -1,0 +1,22 @@
+# --- Core Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+streamlit==1.35.0
+
+# --- AI / Agent Layer ---
+crewai[openai]==0.51.0
+langchain==0.2.5
+
+# --- Data Layer ---
+pandas==2.2.2
+openpyxl==3.1.0
+
+# --- API Utilities ---
+pydantic==2.7.1
+python-dotenv==1.0.1
+requests==2.32.3
+
+# --- Dev Tools ---
+pytest==8.2.2
+truststore
+certifi
